@@ -1,0 +1,19 @@
+{
+  "name": "chroman",
+  "version": "0.1.0",
+  "description": "Chrome automation layer for Claude Code — drop-in replacement for Chrome MCP that keeps DOM and screenshots OUT of the LLM context",
+  "author": "DTHCST / CudtreMan",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "snapshot": "node src/snapshot.js",
+    "click": "node src/click.js",
+    "fill": "node src/fill.js",
+    "auth": "node src/auth.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

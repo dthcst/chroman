@@ -1,0 +1,5 @@
+node_modules/
+CHROMAN_CACHE/
+CHROMAN_LOGS/
+CHROMAN_PROFILES/
+*.log
